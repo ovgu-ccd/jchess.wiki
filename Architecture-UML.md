@@ -1,3 +1,5 @@
+![UML Diagram]( http://yuml.me/6d06ec01.png)
+
 ```uml
 [Application]1-1>[Chat|handlePostMessage(ChatMessage: chatMessage)]
 [Application]1-n>[Game]
@@ -30,5 +32,3 @@
 [Figure]<-[Knight]
 
 ```
-
-http://yuml.me/6d06ec01.png
