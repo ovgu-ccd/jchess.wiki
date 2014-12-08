@@ -1,18 +1,18 @@
-![UML Diagram](http://yuml.me/4693f33e.png)
+![UML Diagram](http://yuml.me/c62ce133.png)
 
 ```uml
-[Application]1-1>[Chat|handlePostMessage(ChatMessage: chatMessage)]
+[Application|handleCreateGame(Settings settings)|Controller controller]1-1>[Chat|handlePostMessage(ChatMessage: chatMessage)]
 [Application]1-n>[Game]
 [Application]1-1>[GUI]
 
 [Game]1-1>[Board|filterTiles(Filter: filter);handleMove(Move: move)]
-[Game]1-3>[IOSystem|handleUpdate(Board: board);handleNextPlayer();handlePostMessage(ChatMessage: chatMessage)]
+[Game]1-3>[IOSystem|handleNextPlayer();handlePostMessage(ChatMessage: chatMessage)]
 
 [IOSystem]<-0..1[GUIConnector]
 [IOSystem]<-0..1[CLIConnector]
 [IOSystem]<-0..1[NIConnector]
 
-[GUIConnector]-.-^[GameTab]
+[GUIConnector]-.-^[GameTab|handleUpdateBoard(Board: board)]
 
 [GUI]<1-1[JChessTabbedPane]
 
