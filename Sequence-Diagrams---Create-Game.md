@@ -1,0 +1,1 @@
+Sequence Diagram how to create a game
