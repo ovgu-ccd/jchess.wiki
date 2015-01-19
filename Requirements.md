@@ -1,15 +1,13 @@
-[Padlink](http://pad.handels-gilde.org/JChess)
-
 Project Commitment:
-* We want to create a 3 player chess. That is modular, extendable and clean.
+* We want to create a 3 player chess. That is modular, extendible and clean.
 * The game logic should be abstracted and not related to the actual UI implementation
-* Thus we want to use a MVC like pattern, that divides the game logik, the different interfaces, only glued by a controller/event machinery
+* Thus we want to use a MVC like pattern, that divides the game logic, the different interfaces, only glued by a controller/event machinery
 
 Requirement Analysis:
   * SOLID:
      - Apply the single responsible principle to all class
      - Apply the liskov substituion principle in any class
-     - Apply the open-close pirnciple
+     - Apply the open-close principle
      - Apply the interface segregation principle
      - Apply the the dependency inversion principle
   * Documentation:
@@ -25,9 +23,9 @@ Requirement Analysis:
       * on a 8-hexagon board
       * and 6 different pieces
         * Rook (R)
-          - Moves on straigt lines forward and backward
+          - Moves on straight lines forward and backward
         * Bishop (B)
-          - Moves on straigt edges forward and backward
+          - Moves on straight edges forward and backward
         * Knight (N)
           - moves two tiles on straight line and one tile adjacent 
         * King (K)
@@ -39,7 +37,7 @@ Requirement Analysis:
         * Pawn (P)
           - moves one tile on straight line
           - can move two tiles if was never moved during this game
-    - The GL should be responsible for any state maintainment    
+    - the GL should be responsible for any state maintainment
     - setup a board with a configuration for each player
         * first rank: R B N K Q N B R
         * second rank: B B B B L B B B B
@@ -52,7 +50,7 @@ Requirement Analysis:
           * to an empty tile 
           * or a tile occupied by an opponent figure
           * when an opponent figure is captured the opponent figure should be remove from the game
-      * if a pawn reachs its other end and should be possible to promote the unit
+      * if a pawn reaches its other end and should be possible to promote the unit
     - A game is a tie if
       * a player cannot do a valid move and his king is not given check
     - A player looses the game
@@ -61,7 +59,7 @@ Requirement Analysis:
     * The user should be available to create a game with 3 players
       * playing via same GUI 
       * or via network
-    * the GUI should be resposible for displaying a game board
+    * the GUI should be responsible for displaying a game board
     * its is responsible for being the bridge between the human and the GL via the controller by
       - allowing to create games
       - select pieces
@@ -69,6 +67,14 @@ Requirement Analysis:
       - reacting to errors
       - and moves from other UIs 
     * It should be possible that more than one game can be played in a single session
+    
+    
+    
+    
+    
+       
+    
+    
     
     
     
