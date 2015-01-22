@@ -1,1 +1,1 @@
-[[home/about.png]]
+[[images/about.png]]
