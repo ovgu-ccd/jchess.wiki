@@ -37,6 +37,7 @@ Requirement Analysis:
         * [$REQ13f] Pawn (P)
           - [$REQ20] moves one tile on straight line
           - [$REQ21] can move two tiles if was never moved during this game
+    - [$REQ42] allow to easily add more figures
     - [$REQ22] the GL should be responsible for any state maintainment
     - [$REQ23] setup a board with a configuration for each player
         * [$REQ23a] first rank: R B N K Q N B R
