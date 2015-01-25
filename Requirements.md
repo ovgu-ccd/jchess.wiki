@@ -52,9 +52,11 @@ Requirement Analysis:
           * [$REQ28c] when an opponent figure is captured the opponent figure should be remove from the game
       * [$REQ29] if a pawn reaches its other end and should be possible to promote the unit
     - [$REQ39] A game is a tie if
-      * [$REQ39a] a player cannot do a valid move and his king is not given check
+      * [$REQ39a] _Obsolete_
+      * [$REQ39b] a player cannot do a valid move
     - [$REQ40] A player looses the game
-      * [$REQ40a] if he cannot do a move keeping his king given check
+      * [$REQ40a] _Obsolete_
+      * [$REQ40b] if his king is captured by an opponent
   * GUI
     * [$REQ30] The user should be available to create a game with 3 players
       * [$REQ30a] playing via same GUI 
