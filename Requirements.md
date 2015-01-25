@@ -69,6 +69,7 @@ Requirement Analysis:
       - [$REQ36] reacting to errors
       - [$REQ37] and moves from other UIs 
     * [$REQ38] It should be possible that more than one game can be played in a single session
+    * [$REQ41] Support different languages
     
     
     
